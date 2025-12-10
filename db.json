@@ -1,0 +1,557 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "name": "Admin",
+      "role": "hr",
+      "token": null
+    },
+    {
+      "id": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "name": "ABISHEK",
+      "email": "abishekyy001@gmail.com",
+      "password": "Abishek09",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-01T08:07:41.590Z"
+    },
+    {
+      "id": "b236ca76-c358-4262-8997-5108b1e3bcae",
+      "name": "ABISHEK",
+      "email": "abishekyy002@gmail.com",
+      "password": "Abishek09",
+      "role": "hr",
+      "approved": true,
+      "createdAt": "2025-12-01T08:08:40.984Z"
+    },
+    {
+      "id": "aea5f026-fd06-4ed9-a459-6b5c765ae588",
+      "name": "ANNAMALAI A",
+      "email": "annama@gmail.com",
+      "password": "Abishek09",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-05T03:15:57.572Z"
+    },
+    {
+      "id": "40f15fbc-9ecc-496e-88a3-796627cd0af3",
+      "name": "Test User",
+      "email": "testuser_1765263973256@example.com",
+      "password": "password123",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-09T07:06:13.314Z"
+    },
+    {
+      "id": "ef1e6fd1-477a-4758-9c4d-1946ac79b248",
+      "name": "Test User",
+      "email": "testuser_1765264149582@example.com",
+      "password": "password123",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-09T07:09:09.636Z"
+    },
+    {
+      "id": "fe12e656-4fce-4ebf-980b-c529491e4499",
+      "name": "Test User",
+      "email": "testuser_1765264319605@example.com",
+      "password": "password123",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-09T07:11:59.661Z"
+    },
+    {
+      "id": "883458c8-d78e-4052-aff9-518986931eb4",
+      "name": "Test User",
+      "email": "testuser_1765264396859@example.com",
+      "password": "password123",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-09T07:13:16.913Z"
+    },
+    {
+      "id": "11c84cbc-fcf0-420e-b92b-f575a350f49d",
+      "name": "Test User",
+      "email": "testuser_1765265082444@example.com",
+      "password": "password123",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-09T07:24:42.494Z"
+    },
+    {
+      "id": "ff290fc7-c37b-468d-99df-2c99a163207b",
+      "name": "Test User",
+      "email": "testuser_1765265324379@example.com",
+      "password": "password123",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-09T07:28:44.432Z"
+    },
+    {
+      "id": "a40145b5-32de-4564-a20c-e664ce2caba7",
+      "name": "Test User",
+      "email": "testuser_1765265812213@example.com",
+      "password": "password123",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-09T07:36:52.259Z"
+    },
+    {
+      "id": "0a0dcd25-6e1c-4026-a9eb-b8747dadc003",
+      "name": "Test User",
+      "email": "testuser_1765266223884@example.com",
+      "password": "password123",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-09T07:43:43.932Z"
+    },
+    {
+      "id": "45f734d6-f905-42ef-873c-b721d306e480",
+      "name": "Test User",
+      "email": "testuser_1765266729186@example.com",
+      "password": "password123",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-09T07:52:09.235Z"
+    },
+    {
+      "id": "9f4dd6dd-98d2-4183-ac7e-f99f82989b81",
+      "name": "Test User",
+      "email": "testuser_1765267093047@example.com",
+      "password": "password123",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-09T07:58:13.095Z"
+    },
+    {
+      "id": "480b7282-49f4-4d45-b30f-f7b2fc48e7a8",
+      "name": "jagan",
+      "email": "jaganmurali5001@gmail.com",
+      "password": "Jagan09",
+      "role": "employee",
+      "approved": true,
+      "createdAt": "2025-12-10T06:57:13.825Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "196651d1-56b2-4f4a-aa3e-969b1cf48219",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-01T08:18:07.365Z",
+      "clockOut": "2025-12-01T08:18:23.521Z",
+      "status": "rejected",
+      "hours": 0.004487777777777778
+    },
+    {
+      "id": "db94bb5a-8e6d-4ac5-a78e-c8a2104ba2af",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:00:51.359Z",
+      "clockOut": "2025-12-04T16:00:51.486Z",
+      "status": "rejected",
+      "hours": 0.00003527777777777778
+    },
+    {
+      "id": "3f96a079-85bf-4a71-88bc-0630ae35007a",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:08:35.119Z",
+      "clockOut": "2025-12-04T16:08:35.240Z",
+      "status": "rejected",
+      "hours": 0.00003361111111111111
+    },
+    {
+      "id": "158d73b8-cd6f-430f-984d-aa7c95da3372",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:20:17.755Z",
+      "clockOut": "2025-12-04T16:20:44.998Z",
+      "status": "rejected",
+      "hours": 0.0075675
+    },
+    {
+      "id": "b7bb559b-11a4-422f-b7c4-f12c62452c90",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:20:45.003Z",
+      "clockOut": "2025-12-04T16:28:57.532Z",
+      "status": "submitted",
+      "hours": 0.13681361111111112
+    },
+    {
+      "id": "4a4a8bcb-7d41-4e7b-a9a6-8795e39e992e",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:28:57.537Z",
+      "clockOut": "2025-12-04T16:29:59.154Z",
+      "status": "submitted",
+      "hours": 0.017115833333333334
+    },
+    {
+      "id": "ddb95406-3902-40ab-9e88-689f00b254c7",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:29:59.159Z",
+      "clockOut": "2025-12-04T16:32:51.613Z",
+      "status": "approved",
+      "hours": 0.04790388888888889
+    },
+    {
+      "id": "f08a18e3-108e-4ee0-b3d2-4db316493d04",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:32:53.677Z",
+      "clockOut": "2025-12-04T16:32:53.804Z",
+      "status": "approved",
+      "hours": 0.00003527777777777778
+    },
+    {
+      "id": "e1102b9b-6fbf-4ae4-b797-1f6df6405498",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:33:00.822Z",
+      "clockOut": "2025-12-04T16:33:00.952Z",
+      "status": "approved",
+      "hours": 0.00003611111111111111
+    },
+    {
+      "id": "3a089e35-067f-4e2b-96ce-0f5c252ddc51",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:33:04.900Z",
+      "clockOut": "2025-12-04T16:33:05.019Z",
+      "status": "approved",
+      "hours": 0.000033055555555555553
+    },
+    {
+      "id": "479458e5-3def-4f34-aae2-c34c123c0247",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:33:05.716Z",
+      "clockOut": "2025-12-04T16:33:05.840Z",
+      "status": "approved",
+      "hours": 0.00003444444444444445
+    },
+    {
+      "id": "20e9e6aa-f9b2-4372-b7be-acd3693bc818",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:33:06.364Z",
+      "clockOut": "2025-12-04T16:33:06.494Z",
+      "status": "approved",
+      "hours": 0.00003611111111111111
+    },
+    {
+      "id": "0c912823-1e6c-4a2f-8c67-4fae15ddd0a0",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:33:07.020Z",
+      "clockOut": "2025-12-04T16:33:07.142Z",
+      "status": "approved",
+      "hours": 0.00003388888888888889
+    },
+    {
+      "id": "d368f717-b840-459c-ac81-577790bc6133",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:33:07.811Z",
+      "clockOut": "2025-12-04T16:33:07.935Z",
+      "status": "approved",
+      "hours": 0.00003444444444444445
+    },
+    {
+      "id": "6af66072-8085-4b50-9fa7-e3c74a0c481b",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:33:08.668Z",
+      "clockOut": "2025-12-04T16:33:08.799Z",
+      "status": "approved",
+      "hours": 0.00003638888888888889
+    },
+    {
+      "id": "7c7dac54-384a-4f1f-9d95-4105da633a16",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:33:09.380Z",
+      "clockOut": "2025-12-04T16:33:09.509Z",
+      "status": "approved",
+      "hours": 0.000035833333333333335
+    },
+    {
+      "id": "34068978-aee9-4b65-8032-7676cd6f35ba",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:33:10.108Z",
+      "clockOut": "2025-12-04T16:33:10.238Z",
+      "status": "approved",
+      "hours": 0.00003611111111111111
+    },
+    {
+      "id": "16037ca1-a391-4ff5-afd8-f62b44690ddb",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:40:38.837Z",
+      "clockOut": "2025-12-04T16:40:38.967Z",
+      "status": "approved",
+      "hours": 0.00003611111111111111
+    },
+    {
+      "id": "c2d8ba10-b789-4ccf-8c7a-e8beec202dc7",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:40:40.155Z",
+      "clockOut": "2025-12-04T16:40:40.283Z",
+      "status": "approved",
+      "hours": 0.00003555555555555555
+    },
+    {
+      "id": "d55e5c4d-38ca-49cc-893b-e549cbd65152",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:40:42.259Z",
+      "clockOut": "2025-12-04T16:40:42.377Z",
+      "status": "approved",
+      "hours": 0.00003277777777777778
+    },
+    {
+      "id": "85f776ce-d091-4d52-9124-605c6691ef72",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:40:43.083Z",
+      "clockOut": "2025-12-04T16:40:43.198Z",
+      "status": "approved",
+      "hours": 0.00003194444444444445
+    },
+    {
+      "id": "b29f82ca-bb53-449f-8305-0a0fb775c4e8",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:40:44.428Z",
+      "clockOut": "2025-12-04T16:40:44.551Z",
+      "status": "approved",
+      "hours": 0.000034166666666666666
+    },
+    {
+      "id": "c48bcde2-256b-480b-ac08-36da0aceba7c",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:46:52.514Z",
+      "clockOut": "2025-12-04T16:49:21.164Z",
+      "status": "approved",
+      "hours": 0.041291666666666664
+    },
+    {
+      "id": "21a93b6b-113e-4376-bbe6-69f080361131",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:49:23.444Z",
+      "clockOut": "2025-12-04T16:49:23.567Z",
+      "status": "approved",
+      "hours": 0.000034166666666666666
+    },
+    {
+      "id": "2caac271-faf1-4542-9fce-156b210ec14c",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:53:19.468Z",
+      "clockOut": "2025-12-04T16:53:19.598Z",
+      "status": "approved",
+      "hours": 0.00003611111111111111
+    },
+    {
+      "id": "75264f83-80af-4909-a10d-c14ba6864651",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:38.228Z",
+      "clockOut": "2025-12-04T16:54:38.347Z",
+      "status": "approved",
+      "hours": 0.000033055555555555553
+    },
+    {
+      "id": "f67857ac-4a07-4307-9d44-1fd6b71c7bcb",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:40.091Z",
+      "clockOut": "2025-12-04T16:54:40.214Z",
+      "status": "approved",
+      "hours": 0.000034166666666666666
+    },
+    {
+      "id": "5ac8a68b-5028-4666-ad15-fdab0739ba44",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:45.571Z",
+      "clockOut": "2025-12-04T16:54:45.696Z",
+      "status": "approved",
+      "hours": 0.00003472222222222222
+    },
+    {
+      "id": "5fb463a3-dc18-4804-8dd5-de664a178022",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:46.258Z",
+      "clockOut": "2025-12-04T16:54:46.380Z",
+      "status": "approved",
+      "hours": 0.00003388888888888889
+    },
+    {
+      "id": "f49e4ec0-2961-4dbf-8438-0c4d2cd42e74",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:46.890Z",
+      "clockOut": "2025-12-04T16:54:47.014Z",
+      "status": "approved",
+      "hours": 0.00003444444444444445
+    },
+    {
+      "id": "257b588f-d831-48b2-9af7-46586e0d63ec",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:47.233Z",
+      "clockOut": "2025-12-04T16:54:47.355Z",
+      "status": "approved",
+      "hours": 0.00003388888888888889
+    },
+    {
+      "id": "21c1ff0e-b26a-414c-8b5d-f952276dd40f",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:47.721Z",
+      "clockOut": "2025-12-04T16:54:47.839Z",
+      "status": "approved",
+      "hours": 0.00003277777777777778
+    },
+    {
+      "id": "0e9c0645-4de2-4a00-92ce-99477260a7db",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:48.064Z",
+      "clockOut": "2025-12-04T16:54:48.194Z",
+      "status": "approved",
+      "hours": 0.00003611111111111111
+    },
+    {
+      "id": "0bbdc226-184a-4326-94e1-2e8694dc6293",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:48.385Z",
+      "clockOut": "2025-12-04T16:54:48.502Z",
+      "status": "approved",
+      "hours": 0.0000325
+    },
+    {
+      "id": "0e26b301-9fd4-418f-8c42-3e357db36a36",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:48.729Z",
+      "clockOut": "2025-12-04T16:54:48.844Z",
+      "status": "approved",
+      "hours": 0.00003194444444444445
+    },
+    {
+      "id": "6efb9aea-6e0a-4016-adb7-37c50576da0e",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T16:54:49.610Z",
+      "clockOut": "2025-12-04T16:54:49.728Z",
+      "status": "approved",
+      "hours": 0.00003277777777777778
+    },
+    {
+      "id": "16a2cc3e-3709-4560-a1d2-0c202af9fddf",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-04T17:01:05.019Z",
+      "clockOut": "2025-12-04T17:01:05.144Z",
+      "status": "approved",
+      "hours": 0.00003472222222222222
+    },
+    {
+      "id": "04b44aad-4761-4672-bd99-0784c469d088",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-05T03:07:12.179Z",
+      "clockOut": "2025-12-05T03:07:12.344Z",
+      "status": "approved",
+      "hours": 0.000045833333333333334
+    },
+    {
+      "id": "f9d2c9c5-620f-4cd6-b4b4-40e6540be630",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-05T03:07:23.327Z",
+      "clockOut": "2025-12-05T03:07:23.491Z",
+      "status": "approved",
+      "hours": 0.00004555555555555555
+    },
+    {
+      "id": "6721a756-cb4f-4add-a6fa-1702cb5005c7",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-05T03:12:33.685Z",
+      "clockOut": "2025-12-05T03:12:33.711Z",
+      "status": "approved",
+      "hours": 0.000007222222222222222
+    },
+    {
+      "id": "454af05b-fa72-4229-a5de-944a3f7e5c57",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-09T08:14:56.274Z",
+      "clockOut": "2025-12-09T08:14:56.392Z",
+      "hours": 0.00003277777777777778
+    },
+    {
+      "id": "b512559b-c537-4d9d-bfb3-b323aa4cce06",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-09T08:14:58.836Z",
+      "clockOut": "2025-12-09T08:14:58.951Z",
+      "hours": 0.00003194444444444445
+    },
+    {
+      "id": "5ec64507-88ad-41c6-b6f7-406e6a3d9fcf",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-09T08:15:00.107Z",
+      "clockOut": "2025-12-09T08:15:00.222Z",
+      "hours": 0.00003194444444444445
+    },
+    {
+      "id": "2d712b41-d3dc-4c38-a8db-defde132891d",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-09T08:52:01.003Z",
+      "clockOut": "2025-12-09T08:52:01.133Z",
+      "hours": 0.00003611111111111111
+    },
+    {
+      "id": "14ef1df2-485c-4dc2-a8c6-15e95dd8f5bc",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-09T08:54:02.517Z",
+      "clockOut": "2025-12-09T08:54:02.646Z",
+      "hours": 0.000035833333333333335
+    },
+    {
+      "id": "b7af3539-1456-4f18-89ae-3c408b035a47",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-09T08:54:03.914Z",
+      "clockOut": "2025-12-09T08:54:04.044Z",
+      "hours": 0.00003611111111111111
+    },
+    {
+      "id": "d5c872a1-bdb1-436a-a3b7-166a809993f2",
+      "userId": "e4bcd8b5-b141-4ab6-a13a-cae304dc06d7",
+      "userName": "ABISHEK",
+      "clockIn": "2025-12-10T06:48:17.578Z",
+      "clockOut": "2025-12-10T06:50:39.987Z",
+      "status": "approved",
+      "hours": 0.039558055555555555
+    }
+  ]
+}
